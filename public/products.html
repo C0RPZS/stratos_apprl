@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stratos - Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Stratos</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="cart.html">Cart <span id="cart-count"></span></a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <section class="products">
+    <h2>Our Products</h2>
+    <div class="toolbar"><input id="search" type="search" placeholder="Search products..."><select id="category"><option value="">All categories</option></select><select id="sort"><option value="">Newest</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></div>
+    <div id="grid" class="grid"></div>
+  </section>
+  <footer>
+    <p>&copy; 2026 Stratos. All rights reserved. · <a href="admin/">Staff</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

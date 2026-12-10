@@ -1,0 +1,702 @@
+[
+{
+"name": "Andromeda Midi Dress",
+"price": 948.0,
+"category": "Dresses",
+"image": "images/p1.jpg",
+"stock": 25
+},
+{
+"name": "Cosmos Cargo Shorts",
+"price": 898.0,
+"category": "Shorts",
+"image": "images/p2.jpg",
+"stock": 25
+},
+{
+"name": "Pulsar Bomber Jacket",
+"price": 2898.0,
+"category": "Jackets",
+"image": "images/p3.jpg",
+"stock": 25
+},
+{
+"name": "Eclipse Hoodie",
+"price": 948.0,
+"category": "Hoodies",
+"image": "images/p4.jpg",
+"stock": 25
+},
+{
+"name": "Eclipse Graphic Tee",
+"price": 398.0,
+"category": "Tops",
+"image": "images/p5.jpg",
+"stock": 25
+},
+{
+"name": "Nebula Midi Dress",
+"price": 898.0,
+"category": "Dresses",
+"image": "images/p6.jpg",
+"stock": 25
+},
+{
+"name": "Astro Crop Top",
+"price": 348.0,
+"category": "Tops",
+"image": "images/p7.jpg",
+"stock": 25
+},
+{
+"name": "Orbit Straight Jeans",
+"price": 1648.0,
+"category": "Bottoms",
+"image": "images/p8.jpg",
+"stock": 25
+},
+{
+"name": "Void Straight Jeans",
+"price": 1448.0,
+"category": "Bottoms",
+"image": "images/p9.jpg",
+"stock": 25
+},
+{
+"name": "Horizon Cargo Shorts",
+"price": 698.0,
+"category": "Shorts",
+"image": "images/p10.jpg",
+"stock": 25
+},
+{
+"name": "Aurora Pleated Skirt",
+"price": 898.0,
+"category": "Bottoms",
+"image": "images/p11.jpg",
+"stock": 25
+},
+{
+"name": "Void Cap",
+"price": 498.0,
+"category": "Accessories",
+"image": "images/p12.jpg",
+"stock": 25
+},
+{
+"name": "Aurora Cap",
+"price": 448.0,
+"category": "Accessories",
+"image": "images/p13.jpg",
+"stock": 25
+},
+{
+"name": "Stellar Polo Shirt",
+"price": 848.0,
+"category": "Tops",
+"image": "images/p14.jpg",
+"stock": 25
+},
+{
+"name": "Lunar Windbreaker",
+"price": 1498.0,
+"category": "Jackets",
+"image": "images/p15.jpg",
+"stock": 25
+},
+{
+"name": "Orbit Polo Shirt",
+"price": 848.0,
+"category": "Tops",
+"image": "images/p16.jpg",
+"stock": 25
+},
+{
+"name": "Quasar Straight Jeans",
+"price": 898.0,
+"category": "Bottoms",
+"image": "images/p17.jpg",
+"stock": 25
+},
+{
+"name": "Lunar Oversized Tee",
+"price": 648.0,
+"category": "Tops",
+"image": "images/p18.jpg",
+"stock": 25
+},
+{
+"name": "Zenith Windbreaker",
+"price": 1598.0,
+"category": "Jackets",
+"image": "images/p19.jpg",
+"stock": 25
+},
+{
+"name": "Meteor Biker Shorts",
+"price": 648.0,
+"category": "Shorts",
+"image": "images/p20.jpg",
+"stock": 25
+},
+{
+"name": "Lunar Bomber Jacket",
+"price": 1498.0,
+"category": "Jackets",
+"image": "images/p21.jpg",
+"stock": 25
+},
+{
+"name": "Zenith Wide-Leg Trousers",
+"price": 948.0,
+"category": "Bottoms",
+"image": "images/p22.jpg",
+"stock": 25
+},
+{
+"name": "Solar Windbreaker",
+"price": 1498.0,
+"category": "Jackets",
+"image": "images/p23.jpg",
+"stock": 25
+},
+{
+"name": "Orbit Hoodie",
+"price": 1198.0,
+"category": "Hoodies",
+"image": "images/p24.jpg",
+"stock": 25
+},
+{
+"name": "Andromeda Zip Hoodie",
+"price": 1198.0,
+"category": "Hoodies",
+"image": "images/p25.jpg",
+"stock": 25
+},
+{
+"name": "Cosmos Crop Top",
+"price": 348.0,
+"category": "Tops",
+"image": "images/p26.jpg",
+"stock": 25
+},
+{
+"name": "Nebula Oversized Tee",
+"price": 498.0,
+"category": "Tops",
+"image": "images/p27.jpg",
+"stock": 25
+},
+{
+"name": "Galaxy Cargo Shorts",
+"price": 748.0,
+"category": "Shorts",
+"image": "images/p28.jpg",
+"stock": 25
+},
+{
+"name": "Starlight Crewneck Sweater",
+"price": 798.0,
+"category": "Tops",
+"image": "images/p29.jpg",
+"stock": 25
+},
+{
+"name": "Comet Oversized Tee",
+"price": 398.0,
+"category": "Tops",
+"image": "images/p30.jpg",
+"stock": 25
+},
+{
+"name": "Void Pleated Skirt",
+"price": 598.0,
+"category": "Bottoms",
+"image": "images/p31.jpg",
+"stock": 25
+},
+{
+"name": "Meteor Wide-Leg Trousers",
+"price": 1398.0,
+"category": "Bottoms",
+"image": "images/p32.jpg",
+"stock": 25
+},
+{
+"name": "Quasar Midi Dress",
+"price": 1298.0,
+"category": "Dresses",
+"image": "images/p33.jpg",
+"stock": 25
+},
+{
+"name": "Stellar Jogger Pants",
+"price": 1048.0,
+"category": "Bottoms",
+"image": "images/p34.jpg",
+"stock": 25
+},
+{
+"name": "Pulsar Biker Shorts",
+"price": 648.0,
+"category": "Shorts",
+"image": "images/p35.jpg",
+"stock": 25
+},
+{
+"name": "Eclipse Bucket Hat",
+"price": 498.0,
+"category": "Accessories",
+"image": "images/p36.jpg",
+"stock": 25
+},
+{
+"name": "Solar Bomber Jacket",
+"price": 1998.0,
+"category": "Jackets",
+"image": "images/p37.jpg",
+"stock": 25
+},
+{
+"name": "Nebula Denim Jacket",
+"price": 2048.0,
+"category": "Jackets",
+"image": "images/p38.jpg",
+"stock": 25
+},
+{
+"name": "Meteor Cargo Pants",
+"price": 1198.0,
+"category": "Bottoms",
+"image": "images/p39.jpg",
+"stock": 25
+},
+{
+"name": "Horizon Wide-Leg Trousers",
+"price": 1248.0,
+"category": "Bottoms",
+"image": "images/p40.jpg",
+"stock": 25
+},
+{
+"name": "Nova Oversized Tee",
+"price": 398.0,
+"category": "Tops",
+"image": "images/p41.jpg",
+"stock": 25
+},
+{
+"name": "Stellar Denim Jacket",
+"price": 2348.0,
+"category": "Jackets",
+"image": "images/p42.jpg",
+"stock": 25
+},
+{
+"name": "Void Crewneck Sweater",
+"price": 1298.0,
+"category": "Tops",
+"image": "images/p43.jpg",
+"stock": 25
+},
+{
+"name": "Quasar Cap",
+"price": 498.0,
+"category": "Accessories",
+"image": "images/p44.jpg",
+"stock": 25
+},
+{
+"name": "Starlight Oversized Tee",
+"price": 698.0,
+"category": "Tops",
+"image": "images/p45.jpg",
+"stock": 25
+},
+{
+"name": "Zenith Jogger Pants",
+"price": 998.0,
+"category": "Bottoms",
+"image": "images/p46.jpg",
+"stock": 25
+},
+{
+"name": "Void Polo Shirt",
+"price": 898.0,
+"category": "Tops",
+"image": "images/p47.jpg",
+"stock": 25
+},
+{
+"name": "Comet Zip Hoodie",
+"price": 1698.0,
+"category": "Hoodies",
+"image": "images/p48.jpg",
+"stock": 25
+},
+{
+"name": "Solar Cargo Pants",
+"price": 1398.0,
+"category": "Bottoms",
+"image": "images/p49.jpg",
+"stock": 25
+},
+{
+"name": "Eclipse Jogger Pants",
+"price": 598.0,
+"category": "Bottoms",
+"image": "images/p50.jpg",
+"stock": 25
+},
+{
+"name": "Eclipse Straight Jeans",
+"price": 1448.0,
+"category": "Bottoms",
+"image": "images/p51.jpg",
+"stock": 25
+},
+{
+"name": "Nova Denim Jacket",
+"price": 1548.0,
+"category": "Jackets",
+"image": "images/p52.jpg",
+"stock": 25
+},
+{
+"name": "Comet Graphic Tee",
+"price": 448.0,
+"category": "Tops",
+"image": "images/p53.jpg",
+"stock": 25
+},
+{
+"name": "Astro Straight Jeans",
+"price": 998.0,
+"category": "Bottoms",
+"image": "images/p54.jpg",
+"stock": 25
+},
+{
+"name": "Pulsar Zip Hoodie",
+"price": 1598.0,
+"category": "Hoodies",
+"image": "images/p55.jpg",
+"stock": 25
+},
+{
+"name": "Solar Cargo Shorts",
+"price": 598.0,
+"category": "Shorts",
+"image": "images/p56.jpg",
+"stock": 25
+},
+{
+"name": "Meteor Hoodie",
+"price": 1098.0,
+"category": "Hoodies",
+"image": "images/p57.jpg",
+"stock": 25
+},
+{
+"name": "Galaxy Wide-Leg Trousers",
+"price": 1298.0,
+"category": "Bottoms",
+"image": "images/p58.jpg",
+"stock": 25
+},
+{
+"name": "Eclipse Denim Jacket",
+"price": 1498.0,
+"category": "Jackets",
+"image": "images/p59.jpg",
+"stock": 25
+},
+{
+"name": "Nova Jogger Pants",
+"price": 848.0,
+"category": "Bottoms",
+"image": "images/p60.jpg",
+"stock": 25
+},
+{
+"name": "Stellar Cargo Shorts",
+"price": 798.0,
+"category": "Shorts",
+"image": "images/p61.jpg",
+"stock": 25
+},
+{
+"name": "Nova Crop Top",
+"price": 398.0,
+"category": "Tops",
+"image": "images/p62.jpg",
+"stock": 25
+},
+{
+"name": "Stellar Cargo Pants",
+"price": 998.0,
+"category": "Bottoms",
+"image": "images/p63.jpg",
+"stock": 25
+},
+{
+"name": "Pulsar Midi Dress",
+"price": 998.0,
+"category": "Dresses",
+"image": "images/p64.jpg",
+"stock": 25
+},
+{
+"name": "Comet Bomber Jacket",
+"price": 2848.0,
+"category": "Jackets",
+"image": "images/p65.jpg",
+"stock": 25
+},
+{
+"name": "Starlight Pleated Skirt",
+"price": 898.0,
+"category": "Bottoms",
+"image": "images/p66.jpg",
+"stock": 25
+},
+{
+"name": "Nebula Crop Top",
+"price": 298.0,
+"category": "Tops",
+"image": "images/p67.jpg",
+"stock": 25
+},
+{
+"name": "Horizon Graphic Tee",
+"price": 398.0,
+"category": "Tops",
+"image": "images/p68.jpg",
+"stock": 25
+},
+{
+"name": "Galaxy Hoodie",
+"price": 1498.0,
+"category": "Hoodies",
+"image": "images/p69.jpg",
+"stock": 25
+},
+{
+"name": "Quasar Pleated Skirt",
+"price": 498.0,
+"category": "Bottoms",
+"image": "images/p70.jpg",
+"stock": 25
+},
+{
+"name": "Zenith Crewneck Sweater",
+"price": 1298.0,
+"category": "Tops",
+"image": "images/p71.jpg",
+"stock": 25
+},
+{
+"name": "Pulsar Windbreaker",
+"price": 898.0,
+"category": "Jackets",
+"image": "images/p72.jpg",
+"stock": 25
+},
+{
+"name": "Aurora Zip Hoodie",
+"price": 1748.0,
+"category": "Hoodies",
+"image": "images/p73.jpg",
+"stock": 25
+},
+{
+"name": "Orbit Crop Top",
+"price": 498.0,
+"category": "Tops",
+"image": "images/p74.jpg",
+"stock": 25
+},
+{
+"name": "Cosmos Zip Hoodie",
+"price": 1798.0,
+"category": "Hoodies",
+"image": "images/p75.jpg",
+"stock": 25
+},
+{
+"name": "Astro Hoodie",
+"price": 898.0,
+"category": "Hoodies",
+"image": "images/p76.jpg",
+"stock": 25
+},
+{
+"name": "Quasar Jogger Pants",
+"price": 998.0,
+"category": "Bottoms",
+"image": "images/p77.jpg",
+"stock": 25
+},
+{
+"name": "Aurora Cargo Pants",
+"price": 1148.0,
+"category": "Bottoms",
+"image": "images/p78.jpg",
+"stock": 25
+},
+{
+"name": "Andromeda Denim Jacket",
+"price": 1698.0,
+"category": "Jackets",
+"image": "images/p79.jpg",
+"stock": 25
+},
+{
+"name": "Aurora Windbreaker",
+"price": 1648.0,
+"category": "Jackets",
+"image": "images/p80.jpg",
+"stock": 25
+},
+{
+"name": "Galaxy Pleated Skirt",
+"price": 898.0,
+"category": "Bottoms",
+"image": "images/p81.jpg",
+"stock": 25
+},
+{
+"name": "Astro Cap",
+"price": 548.0,
+"category": "Accessories",
+"image": "images/p82.jpg",
+"stock": 25
+},
+{
+"name": "Comet Polo Shirt",
+"price": 498.0,
+"category": "Tops",
+"image": "images/p83.jpg",
+"stock": 25
+},
+{
+"name": "Cosmos Cargo Pants",
+"price": 1498.0,
+"category": "Bottoms",
+"image": "images/p84.jpg",
+"stock": 25
+},
+{
+"name": "Starlight Biker Shorts",
+"price": 498.0,
+"category": "Shorts",
+"image": "images/p85.jpg",
+"stock": 25
+},
+{
+"name": "Astro Crewneck Sweater",
+"price": 998.0,
+"category": "Tops",
+"image": "images/p86.jpg",
+"stock": 25
+},
+{
+"name": "Andromeda Crewneck Sweater",
+"price": 1498.0,
+"category": "Tops",
+"image": "images/p87.jpg",
+"stock": 25
+},
+{
+"name": "Cosmos Biker Shorts",
+"price": 348.0,
+"category": "Shorts",
+"image": "images/p88.jpg",
+"stock": 25
+},
+{
+"name": "Cosmos Bucket Hat",
+"price": 398.0,
+"category": "Accessories",
+"image": "images/p89.jpg",
+"stock": 25
+},
+{
+"name": "Lunar Graphic Tee",
+"price": 448.0,
+"category": "Tops",
+"image": "images/p90.jpg",
+"stock": 25
+},
+{
+"name": "Orbit Bucket Hat",
+"price": 598.0,
+"category": "Accessories",
+"image": "images/p91.jpg",
+"stock": 25
+},
+{
+"name": "Lunar Wide-Leg Trousers",
+"price": 948.0,
+"category": "Bottoms",
+"image": "images/p92.jpg",
+"stock": 25
+},
+{
+"name": "Astro Bucket Hat",
+"price": 498.0,
+"category": "Accessories",
+"image": "images/p93.jpg",
+"stock": 25
+},
+{
+"name": "Nebula Polo Shirt",
+"price": 798.0,
+"category": "Tops",
+"image": "images/p94.jpg",
+"stock": 25
+},
+{
+"name": "Horizon Biker Shorts",
+"price": 598.0,
+"category": "Shorts",
+"image": "images/p95.jpg",
+"stock": 25
+},
+{
+"name": "Zenith Bucket Hat",
+"price": 448.0,
+"category": "Accessories",
+"image": "images/p96.jpg",
+"stock": 25
+},
+{
+"name": "Meteor Midi Dress",
+"price": 1648.0,
+"category": "Dresses",
+"image": "images/p97.jpg",
+"stock": 25
+},
+{
+"name": "Starlight Cap",
+"price": 498.0,
+"category": "Accessories",
+"image": "images/p98.jpg",
+"stock": 25
+},
+{
+"name": "Andromeda Bomber Jacket",
+"price": 2998.0,
+"category": "Jackets",
+"image": "images/p99.jpg",
+"stock": 25
+},
+{
+"name": "Void Graphic Tee",
+"price": 598.0,
+"category": "Tops",
+"image": "images/p100.jpg",
+"stock": 25
+}
+]

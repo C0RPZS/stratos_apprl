@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Stratos - Staff Dashboard</title>
+ <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+ <header>
+ <h1>Stratos Staff</h1>
+ <nav id="tabs" hidden></nav>
+ </header>
+ <section id="login">
+ <h2>Staff Login</h2>
+ <form id="login-form"><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password" required><button>Log in</button><p id="login-msg" class="err"></p></form>
+ </section>
+ <section id="app" hidden><p id="who" class="muted"></p><div id="view"></div></section>
+ <footer><p>&copy; 2026 Stratos. <a href="../index.html">Back to shop</a></p></footer>
+ <script src="admin.js"></script>
+</body>
+</html>
