@@ -71,7 +71,7 @@ if (table) {
     const items=Object.entries(getCart()).map(([id,i])=>({id:+id,qty:i.qty}));
     const field=n=>f.elements.namedItem(n).value;
     const total=Object.values(getCart()).reduce((s,i)=>s+i.price*i.qty,0);
-    if(!confirm("Are you sure you want to place this order?\\n\\nPayment: "+(field("payment_method")==="gcash"?"GCash (manual)":"Cash on Delivery")+"\\nTotal: "+peso(total))) return;
+    if(!confirm("Are you sure you want to place this order?\n\nPayment: "+(field("payment_method")==="gcash"?"GCash (manual)":"Cash on Delivery")+"\nTotal: "+peso(total))) return;
     try {
       const r=await post("/api/customer/orders",{name:field("name"),email:field("email"),phone:field("phone"),address:field("address"),payment_method:field("payment_method"),items});
       saveCart({}); render(); f.reset(); document.getElementById("grand-total").textContent="Thank you! Order #"+r.id+" placed ("+peso(r.total)+"). Track it in My Account.";
