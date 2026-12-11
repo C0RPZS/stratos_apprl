@@ -31,7 +31,7 @@
     <button type="button" id="clear">Clear Cart</button>
  <form id="checkout"><h3>Checkout (Cash on Delivery)</h3>
  <input name="name" placeholder="Full name" required><input name="email" type="email" placeholder="Email" required>
- <input name="phone" placeholder="Phone" required><textarea name="address" placeholder="Delivery address" required></textarea>
+ <input name="phone" placeholder="Phone" required><textarea name="address" placeholder="Delivery address" required><label for="payment-method">Payment method</label><select id="payment-method" name="payment_method" required><option value="cod">Cash on Delivery</option><option value="gcash">GCash (manual payment)</option></select><p class="muted">GCash is currently a manual payment option. Online payment processing is not connected.</p></textarea>
  <button type="submit">Place Order</button><p id="order-msg"></p></form>
  </section>
  <footer>
