@@ -65,6 +65,18 @@ if (table) {
     document.getElementById("checkout").style.display = Object.keys(cart).length ? "" : "none";
   };
   render();
+  const checkoutForm = document.getElementById("checkout");
+  const loginNotice = document.getElementById("login-required");
+  fetch("/api/customer/me", { credentials: "same-origin" }).then(async r => {
+    if (!r.ok) throw new Error("login-required");
+    const me = await r.json();
+    checkoutForm.elements.namedItem("name").value = me.name;
+    checkoutForm.elements.namedItem("email").value = me.email;
+    checkoutForm.hidden = false;
+  }).catch(() => {
+    checkoutForm.hidden = true;
+    loginNotice.hidden = false;
+  });
   document.getElementById("clear").onclick = () => { saveCart({}); render(); };
   document.getElementById("checkout").onsubmit = async e => {
     e.preventDefault(); const f=e.target, msg=document.getElementById("order-msg");

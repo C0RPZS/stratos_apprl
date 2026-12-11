@@ -30,8 +30,9 @@
     </table>
     <p id="grand-total"></p>
     <button type="button" id="clear">Clear Cart</button>
- <form id="checkout"><h3>Checkout</h3>
- <input name="name" placeholder="Full name" required><input name="email" type="email" placeholder="Email" required>
+ <p id="login-required" hidden>Please <a href="account.html">log in to your customer account</a> before placing an order.</p>
+ <form id="checkout" hidden><h3>Checkout</h3>
+ <input name="name" placeholder="Full name" required><input name="email" type="email" placeholder="Account email" readonly required>
  <input name="phone" placeholder="Phone" required><textarea name="address" placeholder="Delivery address" required></textarea><label for="payment-method">Payment method</label><select id="payment-method" name="payment_method" required><option value="cod">Cash on Delivery</option><option value="gcash">GCash (manual payment)</option></select><p class="muted">GCash is currently a manual payment option. Online payment processing is not connected.</p>
  <button type="submit">Place Order</button><p id="order-msg"></p></form>
  </section>

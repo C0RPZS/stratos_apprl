@@ -7,6 +7,9 @@ module.exports = function installCustomerRoutes(app, { db, secret, prod }) {
   const limit = rate({ windowMs: 15 * 60e3, max: 20, standardHeaders: true });
   const cookieOpts = { httpOnly: true, sameSite: "lax", secure: prod, maxAge: 8 * 3600e3 };
   const clean = (v, max = 200) => String(v || "").trim().slice(0, max);
+  // Restrict customer sign-ups to established email providers. This validates the domain, not mailbox ownership.
+  const emailDomains = new Set(["gmail.com","googlemail.com","yahoo.com","yahoo.com.ph","yahoo.co.uk","outlook.com","hotmail.com","live.com","icloud.com","me.com","aol.com","proton.me","protonmail.com","gmx.com","zoho.com"]);
+  const validCustomerEmail = value => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) && emailDomains.has(value.split("@").pop());
   const wrap = fn => (req, res) => fn(req, res).catch(err => {
     console.error(err); res.status(500).json({ error: "Something went wrong. Please try again." });
   });
@@ -26,8 +29,8 @@ module.exports = function installCustomerRoutes(app, { db, secret, prod }) {
     await ready;
     const name = clean(req.body.name), email = clean(req.body.email, 254).toLowerCase();
     const password = String(req.body.password || "");
-    if (name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || password.length < 8)
-      return res.status(400).json({ error: "Enter a valid name and email. Password must be at least 8 characters." });
+    if (name.length < 2 || !validCustomerEmail(email) || password.length < 8)
+      return res.status(400).json({ error: "Use a supported email address (Gmail, Yahoo, Outlook, iCloud, Proton Mail, AOL, GMX or Zoho). Password must be at least 8 characters." });
     try {
       const user = (await q("INSERT INTO users(name,email,password_hash,role) VALUES($1,$2,$3,'customer') RETURNING id,name,email", [name, email, bcrypt.hashSync(password, 12)])).rows[0];
       res.cookie("t", jwt.sign({ id: user.id, role: "customer", name: user.name }, secret, { expiresIn: "8h" }), cookieOpts).status(201).json(user);
@@ -64,7 +67,9 @@ module.exports = function installCustomerRoutes(app, { db, secret, prod }) {
     await ready;
     const { name, email, phone, address, items } = req.body;
     const payment = req.body.payment_method;
-    if (![name,email,phone,address].every(v => clean(v)) || !Array.isArray(items) || !items.length || items.length > 50)
+    const account = (await q("SELECT email FROM users WHERE id=$1 AND active=true AND role='customer'", [req.customer.id])).rows[0];
+    if (!account) return res.status(401).json({ error: "Please log in to your customer account." });
+    if (![name,phone,address].every(v => clean(v)) || !Array.isArray(items) || !items.length || items.length > 50)
       return res.status(400).json({ error: "Please complete all checkout fields and add items." });
     if (!["cod","gcash"].includes(payment)) return res.status(400).json({ error: "Choose a valid payment method." });
     const c = await db.connect();
@@ -80,7 +85,7 @@ module.exports = function installCustomerRoutes(app, { db, secret, prod }) {
         total += Number(p.price) * qty; lines.push([p.id,p.name,p.price,qty]);
       }
       const order = (await c.query("INSERT INTO orders(user_id,name,email,phone,address,total,payment_method) VALUES($1,$2,$3,$4,$5,$6,$7) RETURNING id,total,status,payment_method,created_at",
-        [req.customer.id,clean(name),clean(email,254),clean(phone,40),clean(address,500),total,payment])).rows[0];
+        [req.customer.id,clean(name),account.email,clean(phone,40),clean(address,500),total,payment])).rows[0];
       for (const line of lines) await c.query("INSERT INTO order_items(order_id,product_id,name,price,qty) VALUES($1,$2,$3,$4,$5)", [order.id,...line]);
       await c.query("COMMIT"); res.status(201).json(order);
     } catch (err) {
