@@ -35,26 +35,8 @@ const str = (v, n = 200) => String(v || "").trim().slice(0, n);
 // ---------- public ----------
 app.get("/api/products", wrap(async (_, res) => res.json((await q("SELECT id,name,price::float,category,image,stock FROM products WHERE active ORDER BY id DESC")).rows)));
 
-app.post("/api/orders", limit, wrap(async (req, res) => {
-  const { name, email, phone, address, items } = req.body;
-  if (![name, email, phone, address].every(v => str(v)) || !Array.isArray(items) || !items.length || items.length > 50) return res.status(400).json({ error: "Please fill in all fields." });
-  const c = await db.connect();
-  try {
-    await c.query("BEGIN");
-    let total = 0; const lines = [];
-    for (const it of items) {
-      const qty = Math.max(1, Math.min(20, parseInt(it.qty) || 1));
-      const p = (await c.query("SELECT * FROM products WHERE id=$1 AND active FOR UPDATE", [parseInt(it.id)])).rows[0];
-      if (!p) throw new Error("A product in your cart is no longer available.");
-      if (p.stock < qty) throw new Error(`Not enough stock for ${p.name} (${p.stock} left).`);
-      await c.query("UPDATE products SET stock=stock-$1 WHERE id=$2", [qty, p.id]);
-      total += p.price * qty; lines.push([p.id, p.name, p.price, qty]);   // price always comes from the DB
-    }
-    const o = (await c.query("INSERT INTO orders(name,email,phone,address,total) VALUES($1,$2,$3,$4,$5) RETURNING id", [str(name), str(email), str(phone, 40), str(address, 500), total])).rows[0];
-    for (const l of lines) await c.query("INSERT INTO order_items(order_id,product_id,name,price,qty) VALUES($1,$2,$3,$4,$5)", [o.id, ...l]);
-    await c.query("COMMIT"); res.json({ id: o.id, total });
-  } catch (e) { await c.query("ROLLBACK"); res.status(400).json({ error: e.message }); } finally { c.release(); }
-}));
+// Block the legacy guest checkout endpoint. All orders must use the authenticated customer route.
+app.post("/api/orders", (req, res) => res.status(401).json({ error: "Please log in to your customer account before placing an order." }));
 
 app.post("/api/messages", limit, wrap(async (req, res) => {
   const { name, email, message } = req.body;
