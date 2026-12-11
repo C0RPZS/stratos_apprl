@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stratos - My Account</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Stratos</h1><nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="cart.html">Cart <span id="cart-count"></span></a><a class="on" href="account.html">My Account</a></nav></header>
+<section class="account-wrap">
+  <div id="auth-panel" class="account-panel">
+    <h2 id="auth-title">Welcome back</h2><p id="auth-subtitle">Log in to view and manage your orders.</p>
+    <div class="auth-tabs"><button type="button" id="show-login">Log In</button><button type="button" id="show-register" class="secondary">Create Account</button></div>
+    <form id="auth-form"><div id="name-field" hidden><label for="account-name">Full name</label><input id="account-name" name="name" autocomplete="name"></div><label for="account-email">Email</label><input id="account-email" name="email" type="email" autocomplete="email" required><label for="account-password">Password</label><input id="account-password" name="password" type="password" minlength="8" autocomplete="current-password" required><button id="auth-submit" type="submit">Log In</button><p id="auth-message" class="err" role="alert"></p></form>
+  </div>
+  <div id="dashboard" hidden>
+    <div class="account-heading"><div><p class="eyebrow">CUSTOMER ACCOUNT</p><h2>Hello, <span id="customer-name"></span></h2><p>Track your orders and manage your purchases.</p></div><button id="logout" class="secondary">Log Out</button></div>
+    <div class="account-stats"><div class="card"><b id="order-count">0</b>Total orders</div><div class="card"><b id="active-count">0</b>Active orders</div></div>
+    <h3 class="orders-heading">Your Orders</h3><div id="orders-list"></div>
+  </div>
+</section>
+<footer><p>&copy; 2026 Stratos. All rights reserved.</p></footer><script src="script.js"></script><script src="account.js"></script>
+</body></html>

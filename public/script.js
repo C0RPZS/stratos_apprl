@@ -67,12 +67,15 @@ if (table) {
   render();
   document.getElementById("clear").onclick = () => { saveCart({}); render(); };
   document.getElementById("checkout").onsubmit = async e => {
-    e.preventDefault(); const f = e.target, msg = document.getElementById("order-msg");
-    const items = Object.entries(getCart()).map(([id, i]) => ({ id: +id, qty: i.qty }));
+    e.preventDefault(); const f=e.target, msg=document.getElementById("order-msg");
+    const items=Object.entries(getCart()).map(([id,i])=>({id:+id,qty:i.qty}));
+    const field=n=>f.elements.namedItem(n).value;
+    const total=Object.values(getCart()).reduce((s,i)=>s+i.price*i.qty,0);
+    if(!confirm("Are you sure you want to place this order?\n\nPayment: "+(field("payment_method")==="gcash"?"GCash (manual)":"Cash on Delivery")+"\nTotal: "+peso(total))) return;
     try {
-      const r = await post("/api/orders", { name: f.name.value, email: f.email.value, phone: f.phone.value, address: f.address.value, items });
-      saveCart({}); render(); f.reset(); document.getElementById("grand-total").textContent = `Thank you! Order #${r.id} placed (${peso(r.total)}). Pay on delivery.`;
-    } catch (err) { msg.textContent = err.message; }
+      const r=await post("/api/customer/orders",{name:field("name"),email:field("email"),phone:field("phone"),address:field("address"),payment_method:field("payment_method"),items});
+      saveCart({}); render(); f.reset(); document.getElementById("grand-total").textContent="Thank you! Order #"+r.id+" placed ("+peso(r.total)+"). Track it in My Account.";
+    } catch(err) { msg.textContent=err.message+(err.message.toLowerCase().includes("log in")?" Visit My Account to log in or create an account.":""); }
   };
 }
 

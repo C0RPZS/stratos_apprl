@@ -129,4 +129,4 @@ app.patch("/api/admin/users/:id", adminOnly, wrap(async (req, res) => {
   await q("UPDATE users SET active=$1 WHERE id=$2", [!!req.body.active, req.params.id]); res.json({ ok: true });
 }));
 
-init().then(() => app.listen(process.env.PORT || 3000, () => console.log("Stratos running"))).catch(e => { console.error(e); process.exit(1); });
+init().then(() => { require("./customer")(app, { db, secret: SECRET, prod }); app.listen(process.env.PORT || 3000, () => console.log("Stratos running")); }).catch(e => { console.error(e); process.exit(1); });
