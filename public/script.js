@@ -28,8 +28,31 @@ if (grid) {
     grid.replaceChildren(...(list.length ? list.map(card) : [el("p", { textContent: "No products found." })]));
   };
   const card = p => {
-    const img = el("img", { src: p.image || NOIMG, alt: p.name, width: 400, height: 400, loading: "lazy" });
-    img.onerror = () => { img.onerror = null; img.src = NOIMG; };
+    const img = el("img", { alt: p.name, width: 400, height: 400, loading: "lazy" });
+    // Try the stored path and common extensions before showing the fallback.
+    const imageCandidates = (() => {
+      const raw = String(p.image || "").trim().replace(/\\/g, "/");
+      if (!raw) return [];
+      if (/^(https?:|data:|blob:)/i.test(raw)) return [raw];
+      let file = raw.replace(/^\/+/, "").replace(/^public\//i, "");
+      if (!file.includes("/")) file = "images/" + file;
+      const candidates = ["/" + file];
+      const match = file.match(/^(.*)\.(jpg|jpeg|png|webp)$/i);
+      if (match) {
+        for (const ext of ["jpg", "jpeg", "png", "webp"]) {
+          const candidate = "/" + match[1] + "." + ext;
+          if (!candidates.includes(candidate)) candidates.push(candidate);
+        }
+      }
+      return candidates;
+    })();
+    let imageIndex = 0;
+    img.onerror = () => {
+      imageIndex += 1;
+      if (imageIndex < imageCandidates.length) img.src = imageCandidates[imageIndex];
+      else { img.onerror = null; img.src = NOIMG; }
+    };
+    img.src = imageCandidates[0] || NOIMG;
     const btn = el("button", { type: "button", className: "add", textContent: p.stock > 0 ? "Add to Cart" : "Sold out", disabled: p.stock < 1 });
     btn.onclick = () => {
       const c = getCart(), have = c[p.id]?.qty || 0;
