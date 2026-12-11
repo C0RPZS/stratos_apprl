@@ -72,6 +72,7 @@ if (table) {
     const me = await r.json();
     checkoutForm.elements.namedItem("name").value = me.name;
     checkoutForm.elements.namedItem("email").value = me.email;
+    checkoutForm.hidden = false;
   }).catch(() => {
     checkoutForm.hidden = true;
     loginNotice.hidden = false;
